@@ -1,88 +1,55 @@
-[![MasterHead](https://github.com/gabrielescudine/gabrielescudine/blob/main/banner_github.gif)](https://github.com/gabrielescudine/gabrielescudine/blob/main/banner_github.gif)
-
- &nbsp;
-
-
-## Skill Set 🧑‍💻:
-<p>Here are some technologies and tools I frequently work with and am continually improving my expertise in.</p>
-
-<p><strong>Programming Languages</strong></p>
-<div style="display:inline-block;">
-  <img align="center" alt="Python" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" /> &nbsp;
-  <img align="center" alt="SQL" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" /> &nbsp;
-  <img align="center" alt="HTML" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" /> &nbsp;
-  <img align="center" alt="CSS" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" /> &nbsp;
-  <img align="center" alt="JavaScript" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" /> &nbsp;
-</div>
-
-&nbsp;
-
-<p><strong>Data Science Libraries</strong></p>
-<div style="display:inline-block;">
-  <img align="center" alt="Pandas" height="50" width="50" src="https://pandas.pydata.org/static/img/pandas_mark.svg" /> &nbsp;
-  <img align="center" alt="NumPy" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/numpy/numpy-original.svg" /> &nbsp;
-  <img align="center" alt="Matplotlib" height="50" width="50" src="https://matplotlib.org/_static/images/logo2.svg" /> &nbsp;
-  <img align="center" alt="Seaborn" height="50" width="50" src="https://seaborn.pydata.org/_static/logo-wide-lightbg.svg" /> &nbsp;
-  <img align="center" alt="Scikit-learn" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/scikitlearn/scikitlearn-original.svg" /> &nbsp;
-  <img align="center" alt="Statsmodels" height="50" width="50" src="https://www.statsmodels.org/stable/_images/statsmodels-logo-v2-horizontal.svg" />
-</div>
-
-&nbsp;
-
-<p><strong>Front-end Frameworks & Libraries</strong></p>
-<div style="display:inline-block;">
-  <img align="center" alt="React" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" /> &nbsp;
-  <img align="center" alt="jQuery" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jquery/jquery-original.svg" /> &nbsp;
-  <img align="center" alt="Bootstrap" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" />
-</div>
-
-&nbsp;
-
-<p><strong>Tools & Platforms</strong></p>
-<div style="display:inline-block;">
-  <img title="VS Code" alt="VS Code" width="50px" src="https://img.icons8.com/fluent/48/000000/visual-studio-code-2019.png" /> &nbsp;
-  <img title="Git" alt="Git" width="50px" src="https://raw.githubusercontent.com/github/explore/master/topics/git/git.png" /> &nbsp;
-  <img title="Linux" alt="Linux" width="50px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" /> &nbsp;
-  <img title="Jupyter Notebook" alt="Jupyter Notebook" width="50px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" /> &nbsp;
-  <img title="MySQL" alt="MySQL" width="50px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" /> &nbsp;
-  <img title="SQLite" alt="SQLite" width="50px" src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/sqlite/sqlite-original.svg" /> &nbsp;
-  <img title="Microsoft Azure" alt="Azure" width="50px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" /> &nbsp;
-  <img title="Azure DevOps" alt="Azure DevOps" width="50px" src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/azuredevops/azuredevops-original.svg" />
-</div>
-
-&nbsp;
-
-## Additional Skills & Interests 🚀:
-
-- Data Engineer (Webscraping, synthetic generation, data cleaning and transformation)
-- Machine Learning basics  
-- Agile Methodologies  
-- Data Visualization with Power BI  
-- Cloud Platforms (Azure basics)
-
-&nbsp;
-
-## GitHub Stats 📊
 <p align="center">
-<img title="GitHub Stats" alt="GitHub Stats" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=gabrielescudine&theme=dracula">
-<!-- <img title="GitHub Streak Stats" alt="GitHub Streak Stats" src="https://github-readme-streak-stats.herokuapp.com/?user=gabrielescudine&theme=dracula"> -->
-<img title="GitHub Summary Card" alt="GitHub Summary Card" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gabrielescudine&theme=dracula">
+  <img src="./assets/banner.svg" alt="Gabriel Escudine - Data Analytics, Data Science and Business Intelligence" width="100%" />
 </p>
 
-## Let's Connect! 🙋‍♂️
+## About
 
-<div> 
-  <a href="mailto:contact@gabrielescudine.com" target="_blank">
-    <img src="https://img.icons8.com/fluent/48/000000/new-post.png" width="40" alt="Email" />
-  </a> &nbsp;
- 
-  <a href="https://www.linkedin.com/in/gabrieljoffilyescudine/" target="_blank">
-    <img src="https://github.com/gabrielescudine/gabrielescudine/assets/78106309/ab09a66c-ea10-46cf-95ec-23a423846cd1" width="40" alt="LinkedIn" />
-  </a> 
-</div>
-&nbsp;&nbsp;
+Computer Science student (8th semester) focused on Data Analytics, Data Science, and Business Intelligence.
 
-&nbsp;
+My work involves mapping processes, structuring documentation (presentations, spreadsheets, and reports), and analyzing data with Power BI and Python. When it comes to data analysis, I handle the whole process from data preparation and modeling to dashboards and findings. Lately I have also been spending more time with SQL, Snowflake, and Excel.
 
-  
- [![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=catppuccin_mocha)](https://github.com/piyushsuthar/github-readme-quotes)
+---
+
+## Projects
+
+| Project | Stack | Summary |
+| :--- | :--- | :--- |
+| [E-commerce Analysis (Olist)](https://github.com/gabrielescudine/ecommerce-analysis-snowflake) | Snowflake, SQL, Python | Relational analysis of the Olist Brazilian e-commerce dataset covering sales, delivery times, sellers, reviews, and cancellations. |
+| [Pokédex Analytics Dashboard](https://github.com/gabrielescudine/pokedex-powerbi) | Power BI, DAX, REST API | Interactive Power BI report built from PokéAPI data, covering Power Query transformations, dimensional modeling, and DAX measures. |
+| [Email Spam Classifier](https://github.com/gabrielescudine/Email_Classifier) | Python, Scikit-learn, Pandas | Spam classifier using Multinomial Naive Bayes, with exploratory data analysis, plots, and standard classification metrics. |
+
+---
+
+## Technical Stack
+
+**Languages & Querying**  
+![Python](https://img.shields.io/badge/Python-1F2937?style=flat-square&logo=python&logoColor=38BDF8)
+![SQL](https://img.shields.io/badge/SQL-1F2937?style=flat-square)
+
+**Data Analysis & BI**  
+![Power BI](https://img.shields.io/badge/Power%20BI-1F2937?style=flat-square)
+![Excel](https://img.shields.io/badge/Excel-1F2937?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-1F2937?style=flat-square&logo=pandas&logoColor=FFFFFF)
+![NumPy](https://img.shields.io/badge/NumPy-1F2937?style=flat-square&logo=numpy&logoColor=38BDF8)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-1F2937?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-1F2937?style=flat-square)
+
+**Machine Learning & Statistics**  
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1F2937?style=flat-square&logo=scikitlearn&logoColor=F7931E)
+![Statsmodels](https://img.shields.io/badge/Statsmodels-1F2937?style=flat-square)
+
+**Data Platforms & Tools**  
+![Snowflake](https://img.shields.io/badge/Snowflake-1F2937?style=flat-square&logo=snowflake&logoColor=29B5E8)
+![MySQL](https://img.shields.io/badge/MySQL-1F2937?style=flat-square&logo=mysql&logoColor=4479A1)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-1F2937?style=flat-square)
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-1F2937?style=flat-square)
+![Git](https://img.shields.io/badge/Git-1F2937?style=flat-square&logo=git&logoColor=F05032)
+![Linux](https://img.shields.io/badge/Linux-1F2937?style=flat-square&logo=linux&logoColor=FCC624)
+![Jupyter](https://img.shields.io/badge/Jupyter-1F2937?style=flat-square&logo=jupyter&logoColor=F37626)
+
+---
+
+## Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-gabrieljoffilyescudine-0A66C2?style=flat-square&labelColor=1F2937)](https://www.linkedin.com/in/gabrieljoffilyescudine/)
+[![Email](https://img.shields.io/badge/Email-gabrieljescudine.05%40gmail.com-38BDF8?style=flat-square&labelColor=1F2937)](mailto:gabrieljescudine.05@gmail.com)
