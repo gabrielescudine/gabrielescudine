@@ -6,7 +6,7 @@
 
 Computer Science student (8th semester) focused on Data Analytics, Data Science, and Business Intelligence.
 
-Most of my work involves querying and cleaning data with SQL and Python, building dashboards in Power BI, and working with predictive models in Scikit-learn. Lately I have been spending more time with Snowflake, Excel, and dimensional modeling.
+My work involves mapping processes, structuring documentation (presentations, spreadsheets, and reports), and analyzing data with Power BI and Python. When it comes to data analysis, I handle the whole process from data preparation and modeling to dashboards and findings. Lately I have also been spending more time with SQL, Snowflake, and Excel.
 
 ---
 
@@ -41,7 +41,6 @@ Most of my work involves querying and cleaning data with SQL and Python, buildin
 **Data Platforms & Tools**  
 ![Snowflake](https://img.shields.io/badge/Snowflake-1F2937?style=flat-square&logo=snowflake&logoColor=29B5E8)
 ![MySQL](https://img.shields.io/badge/MySQL-1F2937?style=flat-square&logo=mysql&logoColor=4479A1)
-![SQLite](https://img.shields.io/badge/SQLite-1F2937?style=flat-square&logo=sqlite&logoColor=38BDF8)
 ![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-1F2937?style=flat-square)
 ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-1F2937?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-1F2937?style=flat-square&logo=git&logoColor=F05032)
