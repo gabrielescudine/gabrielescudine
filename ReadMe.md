@@ -16,7 +16,7 @@ My work involves mapping processes, structuring documentation (presentations, sp
 | :--- | :--- | :--- |
 | [E-commerce Analysis (Olist)](https://github.com/gabrielescudine/ecommerce-analysis-snowflake) | Snowflake, SQL, Python | Relational analysis of the Olist Brazilian e-commerce dataset covering sales, delivery times, sellers, reviews, and cancellations. |
 | [Pokédex Analytics Dashboard](https://github.com/gabrielescudine/pokedex-powerbi) | Power BI, DAX, REST API | Interactive Power BI report built from PokéAPI data, covering Power Query transformations, dimensional modeling, and DAX measures. |
-| [Email Spam Classifier](https://github.com/gabrielescudine/Email_Classifier) | Python, Scikit-learn, Pandas | Spam classifier using Multinomial Naive Bayes, with exploratory data analysis, plots, and standard classification metrics. |
+| [Email Spam Classifier](https://github.com/gabrielescudine/email-spam-classifier) | Python, Scikit-learn, Pandas | Spam classifier using Multinomial Naive Bayes, with exploratory data analysis, plots, and standard classification metrics. |
 
 ---
 
